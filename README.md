@@ -3,7 +3,7 @@
 ### Full Stack Engineer & CTO · Co-Founder @EduSyncuz · Building SaaS Products
 ### React · NestJS · Flutter · AI-Assisted Dev · Open to Remote Opportunities 🌍
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-abdulboriy.uz-black?style=for-the-badge&logo=safari&logoColor=white)](https://abdulboriy.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abdulboriy.dev-black?style=for-the-badge&logo=safari&logoColor=white)](https://abdulboriy.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdulboriy_Malikov-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdulboriymalikov)
 [![GitHub](https://img.shields.io/badge/GitHub-MrHumble24-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MrHumble24)
 
